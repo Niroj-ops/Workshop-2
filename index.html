@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <h1 class="logo">Niroj Portfolio</h1>
+
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Toggle Button -->
+      <button class="menu-toggle" id="menu-button">☰</button>
+    </nav>
+
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    
+    <video autoplay loop muted playsinline class="hero-video">
+      <source src="https://cdn.pixabay.com/video/2022/12/10/142363-780562112_large.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+      <h2>Hello, I'm</h2>
+      <h1 class="hero-name">Niroj Basnet</h1>
+      <p class="hero-text">A Cyber Security Student</p>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="content-box">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+      <img src="Images/Niroj.jpeg" alt="Profile Photo" class="profile-photo">
+      <p>
+        I am a Cyber Security student currently studying at Herald College Kathmandu.
+        I am passionate about ethical hacking, networking, and system security.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="content-box">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skill-container">
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1822/1822899.png" width="60">
+        <h3>Programming</h3>
+        <p>Python, C, HTML & CSS</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2889/2889676.png" width="60">
+        <h3>Cyber Security</h3>
+        <p>Networking, Linux, Ethical Hacking Basics</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/841/841364.png" width="60">
+        <h3>Web Development</h3>
+        <p>Frontend Design & UI Styling</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="content-box">
+    <h2 class="section-title">Projects</h2>
+
+    <div id="projects-grid">
+
+      <div class="project-card">
+        <img src="Images/Portfolio.png" alt="Portfolio Website">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio built with HTML & CSS.</p>
+      </div>
+
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1614414550670-e4c1e1f51d7d?q=80" alt="Cyber Security Notes">
+        <h3>Cyber Security Notes</h3>
+        <p>Structured notes on networking & security.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="content-box">
+    <h2 class="section-title">Contact Me</h2>
+
+    <form id="contact-form-id">
+      <label>Name</label>
+      <input type="text" id="name">
+
+      <label>Email</label>
+      <input type="email" id="email">
+
+      <label>Message</label>
+      <textarea id="message"></textarea>
+
+      <button>Submit</button>
+
+      <div id="form-message"></div>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>&copy; 2025 All Rights Reserved</h3>
+    <h3>Designed by <b>Niroj Basnet</b></h3>
+
+    <div class="social-icons">
+     <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.linkedin.com/333" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </footer>
+
+</body>
+</html>
